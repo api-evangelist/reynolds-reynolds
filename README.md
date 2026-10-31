@@ -1,4 +1,4 @@
-# Reynolds and Reynolds (reynolds-reynolds)
+# Reynolds and Reynolds
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,90 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Reynolds and Reynolds is one of the automotive industry's largest Dealership Management System (DMS) providers. Its ERA-IGNITE and POWER platforms run the core of thousands of franchised car dealerships - sales and desking, F&I, service and repair orders, parts inventory, CRM, and dealership accounting.
+Reynolds and Reynolds is one of the automotive industry's largest Dealership Management System (DMS) providers, running the ERA-IGNITE and POWER platforms that operate the core of thousands of franchised car dealerships - sales and desking, F&I, service and repair orders, parts inventory, CRM, and dealership accounting. Reynolds does NOT publish an open, self-serve developer API. All programmatic access to DMS data flows through the Reynolds Certified Interface (RCI) program, a certification-gated, contract-and-NDA partner program run by Reynolds Data Management. RCI provides secured, real-time, bi-directional interfaces so certified third parties can read from and write back to a dealer's Reynolds DMS. There is no public developer portal, no public API reference, and no published OpenAPI. The APIs below are logical groupings of the DMS data domains exposed through RCI; endpoints are modeled, not sourced from public documentation.
 
-**Important: there is no open, self-serve Reynolds developer API.** Reynolds does not publish a public developer portal, a public API reference, or an OpenAPI definition. All sanctioned programmatic access to a dealer's Reynolds DMS flows through the **Reynolds Certified Interface (RCI)** program, run by Reynolds Data Management.
+**Areas:** Automotive · Dealership Management System · DMS · Reynolds Certified Interface · RCI · Certified Interface · Partner API · Gated Access
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/reynolds-reynolds/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/reynolds-reynolds/refs/heads/main/apis.yml)
+## Reynolds and Reynolds on APIs.io
 
-## Access Model: Certification-Gated Partner Program
+Everything profiled for Reynolds and Reynolds is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reynolds-reynolds/](https://apis.io/providers/reynolds-reynolds/)** — or go straight to one of the APIs or properties below.
 
-The Reynolds Certified Interface (RCI) program has provided the industry's controlled path to Reynolds DMS data since 2005. Its defining characteristics:
+### APIs (6)
 
-- **Certification required.** A third party must apply, pass a technical and security review, and be certified before it can integrate. Reynolds maintains a public list of certified RCI third-party vendors.
-- **Contract and NDA.** RCI terms, interface specifications, and pricing are covered by NDA and negotiated per partner. They are not published.
-- **Secured, real-time, bi-directional.** RCI delivers real-time interfaces that can both read from and write back to a dealer's Reynolds DMS (the "DMS write-back" pattern used by inventory, pricing, service-scheduling, and CRM vendors).
-- **Not free, not instant.** Publicly reported figures are anecdotal and dated - a dealer forum cited roughly $70K circa 2007 plus recurring per-dealer ("rooftop") fees, with a multi-month certification queue. Treat these as directional only; contact Reynolds Data Management for current terms.
+- [Reynolds DMS Customer Data API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-dms-customer-data-api/) — Access to dealership customer and prospect records held in the Reynolds ERA-IGNITE / POWER DMS - contact details, ownership history, and marketing consent -…
+- [Reynolds Vehicle Inventory API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-vehicle-inventory-api/) — New and used vehicle inventory in the Reynolds DMS - VINs, stock numbers, pricing, and status - available to certified partners for read and pricing…
+- [Reynolds Sales, Deals and F&I API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-sales-deals-fi-api/) — Retail and lease deal, desking, and Finance and Insurance (F&I) data in the Reynolds DMS - deal structures, lender submissions, and F&I products - for…
+- [Reynolds Service and Repair Orders API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-service-repair-orders-api/) — Service department data - repair orders, labor operations, and appointments - in the Reynolds DMS. Certified service and scheduling partners push…
+- [Reynolds Parts Inventory API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-parts-inventory-api/) — Parts department data in the Reynolds DMS - on-hand quantities, pricing, purchase orders, and suppliers - for certified parts, catalog, and e-commerce…
+- [Reynolds Accounting API](https://apis.io/apis/reynolds-reynolds/reynolds-reynolds-accounting-api/) — Dealership accounting data in the Reynolds DMS - general ledger entries, accounts receivable and payable, cash receipts, and postings - exposed to certified…
 
-Because there is no public API specification, the APIs listed here are **logical DMS data domains** exposed through RCI, and their endpoints are **modeled, not sourced** from any public Reynolds documentation. No public base URLs, endpoint paths, or authentication schemes are asserted.
+### Published properties
 
-## Tags
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-- Automotive
-- Dealership Management System
-- DMS
-- Reynolds Certified Interface
-- RCI
-- Certified Interface
-- Partner API
-- Gated Access
+#### Security (1)
 
-## Timestamps
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Created:** 2026-07-10
-- **Modified:** 2026-07-10
+- [Reynolds Reynolds Domain Security](https://apis.io/security/reynolds-reynolds/reynolds-reynolds-domain-security/)
 
-## APIs (logical domains, endpoints modeled)
+#### Plans and pricing (1)
 
-### Reynolds DMS Customer Data API
+Published plans, tiers and prices.
 
-Customer and prospect records held in the Reynolds DMS - contact details, ownership history, and marketing consent - read and (per certification scope) written back through RCI.
+- [Reynolds Reynolds Plans Pricing](https://apis.io/plans/reynolds-reynolds/reynolds-reynolds-plans-pricing/)
 
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
+## Where to find this API
 
-### Reynolds Vehicle Inventory API
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-New and used vehicle inventory - VINs, stock numbers, pricing, and status - available to certified partners for read and pricing write-back.
-
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-
-### Reynolds Sales, Deals and F&I API
-
-Retail and lease deal, desking, and Finance and Insurance data - deal structures, lender submissions, and F&I products - for certified partners.
-
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-
-### Reynolds Service and Repair Orders API
-
-Repair orders, labor operations, and service appointments. Certified scheduling partners push appointments into the DMS and pull DMS appointments and repair orders in real time.
-
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-
-### Reynolds Parts Inventory API
-
-Parts on-hand quantities, pricing, purchase orders, and suppliers, for certified parts, catalog, and e-commerce partners.
-
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-
-### Reynolds Accounting API
-
-Dealership accounting - general ledger, AR/AP, cash receipts, and postings - exposed to certified accounting and reporting partners.
-
-- **Documentation:** [Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/reynolds-and-reynolds)
 - [Website](https://www.reyrey.com)
-- [Documentation - Reynolds Certified Interface](https://www.reyrey.com/partners/reynolds-certified-interface)
-- [Sign Up - Reynolds Data Management](https://www.reyrey.com/company/reynolds-data-management)
-- [Plans](plans/reynolds-reynolds-plans-pricing.yml)
+- [Documentation](https://www.reyrey.com/partners/reynolds-certified-interface)
+- [Sign up](https://www.reyrey.com/company/reynolds-data-management)
+- [Blog](https://www.reyrey.com/resources/blog)
 
-## WebSocket Review
+## API Evangelist rating
 
-Does Reynolds and Reynolds expose a documented public WebSocket API? **No.** See [review.yml](review.yml). Reynolds publishes no public API of any kind; all access is gated behind the certification-only, NDA-covered RCI program, and no WebSocket endpoint is documented publicly.
+**Kin Score 10.9** — minimal · rubric 0.24.0 · scored 2026-10-17
 
-## Maintainers
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 18.4 |
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reynolds-reynolds/](https://apis.io/providers/reynolds-reynolds/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Reynolds and Reynolds: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/reynolds-reynolds/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
