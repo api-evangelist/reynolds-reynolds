@@ -89,13 +89,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Reynolds Reynolds Domain Security](https://apis.io/security/reynolds-reynolds/reynolds-reynolds-domain-security/)
+- [Reynolds and Reynolds Domain Security](https://apis.io/security/reynolds-reynolds/reynolds-reynolds-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Reynolds Reynolds Plans Pricing](https://apis.io/plans/reynolds-reynolds/reynolds-reynolds-plans-pricing/)
+- [Reynolds and Reynolds Plans Pricing](https://apis.io/plans/reynolds-reynolds/reynolds-reynolds-plans-pricing/)
 
 ## Where to find this API
 
@@ -104,11 +104,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.reyrey.com)
 - [Documentation](https://www.reyrey.com/partners/reynolds-certified-interface)
 - [Sign up](https://www.reyrey.com/company/reynolds-data-management)
+- [Support](https://support.reyrey.com/)
 - [Blog](https://www.reyrey.com/resources/blog)
+- [Terms of service](https://www.reyrey.com/ext/terms-and-conditions-of-purchase-order)
+- [Privacy policy](https://support.reyrey.com/Privacy.aspx)
 
 ## API Evangelist rating
 
-**Kin Score 10.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -117,7 +120,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -142,8 +145,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reynolds-reynolds/](https://apis.io/providers/reynolds-reynolds/).
 
